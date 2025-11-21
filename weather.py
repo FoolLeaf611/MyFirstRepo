@@ -1,4 +1,4 @@
 temperature = -5
 wind_speed = 12
-print('Температура:', temperature, '°C')
-print('Скорость ветра:', wind_speed, 'м/с')
+print('Temperature:', temperature, 'C')
+print('Wind speed:', wind_speed, 'm/s')
