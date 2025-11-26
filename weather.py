@@ -11,3 +11,4 @@ def display_weather():
 
 if __name__ == "__main__":
     display_weather()
+print("Изменение для Pull Request")
